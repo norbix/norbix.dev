@@ -79,11 +79,12 @@ sequenceDiagram
     Browser->>Browser: Run handler and build request
     alt Client-side failure
         Browser-->>User: No request is sent
-    else Request is sent
-        Browser->>API: HTTP request
+    else Request is attempted
         alt Request blocked or transport fails
+            Note over Browser,API: Request may never reach the API
             Browser-->>User: No API response reaches the page
         else API responds
+            Browser->>API: HTTP request
             API-->>Browser: Status and response body
             alt Error response
                 Browser-->>User: Error is shown or mishandled
