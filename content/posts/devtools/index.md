@@ -54,6 +54,10 @@ Those questions narrow the investigation. A senior engineer can then choose a li
 
 The browser is one observer in a distributed system. Its evidence is valuable, but it does not automatically explain what happened inside a server, proxy, queue, or database.
 
+**Backend telemetry** is diagnostic data collected by servers and their dependencies. Logs record events and errors, metrics measure things like error rates and response times, and traces follow a request across services.
+
+For example, if DevTools shows a `500` response, a request ID or timestamp can help find the corresponding backend log or trace and investigate the cause.
+
 ```mermaid
 flowchart LR
     symptom["User-visible symptom"] --> browser["Browser execution<br/>(Console / Sources)"]
