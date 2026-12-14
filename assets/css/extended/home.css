@@ -4,8 +4,7 @@ body.home {
   background: var(--theme);
 }
 body.home.dark {
-  --home-muted: #bebdbb;
-  --primary: #f0efeb;
+  --home-muted: var(--secondary);
 }
 .home .main { max-width: 1380px; padding: 0 24px 32px; }
 .home-hero { text-align: center; padding: 42px 0 44px; }

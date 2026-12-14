@@ -1,12 +1,12 @@
-/* Shared branding, using the original homepage's theme-specific gold values. */
+/* Keep a darker gold for contrast in light mode. */
 :root {
   --brand-gold: #805900;
   --brand-line: #d8cfbd;
   --brand-serif: Georgia, "Times New Roman", serif;
 }
 body.dark {
-  --brand-gold: #eac16b;
-  --brand-line: #3c3932;
+  --brand-gold: #ffda77;
+  --brand-line: #344776;
 }
 
 .header { border-bottom: 1px solid var(--brand-line); }
