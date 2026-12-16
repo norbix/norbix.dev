@@ -103,6 +103,12 @@ name = "📡 RSS"
 url = "/index.xml"
 weight = 40
 
+[[menu.main]]
+identifier = "shn"
+name = "Software House NORBIX"
+url = "https://shn.norbix.dev/"
+weight = 50
+
 # Syntax highlighting
 [markup]
 [markup.highlight]
