@@ -170,6 +170,8 @@ Some common tools and patterns used by platform teams:
 
 - `Observability`: Prometheus, Grafana, OpenTelemetry
 
+### Terraform and DevOps courses {#terraform-and-devops-courses}
+
 If you're getting started with infrastructure as code, I recommend the [Terraform and DevOps courses](https://www.youtube.com/@mihaicode2005) by my colleague Mihai at ACN.
 
 ---
