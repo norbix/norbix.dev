@@ -120,7 +120,7 @@ The blog follows the same principles I value in software projects: version contr
 ## Connect With Me
 
 - **GitHub:** [@norbix](https://github.com/norbix)
-- **LinkedIn:** [@norbix-dev](https://www.linkedin.com/in/norbix-dev)
+- **LinkedIn:** {{< linkedin >}}
 - **X:** [@norbixjakubczak](https://x.com/norbixjakubczak)
 - **Email:** [norbert.jakubczak@gmail.com](mailto:norbert.jakubczak@gmail.com)
 - **Phone:** [+48 885 259 225](tel:+48885259225)

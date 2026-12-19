@@ -9,6 +9,8 @@ body.home.dark {
 .home .main { max-width: 1380px; padding: 0 24px 32px; }
 .home-hero { text-align: center; padding: 42px 0 44px; }
 .home-avatar { display: block; margin: 0 auto 12px; border-radius: 50%; }
+.home-name svg { display: inline-block; width: .45em; height: .45em; vertical-align: middle; }
+.home-name a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 .home-name { font: 400 clamp(36px, 4.9vw, 70px)/1.16 var(--brand-serif); }
 .home-role {
   margin-top: 10px;

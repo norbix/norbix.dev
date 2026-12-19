@@ -11,6 +11,8 @@ buildExpired = false
 pagerSize = 10
 
 [params]
+personalLinkedInURL = "https://www.linkedin.com/in/norbix-dev/"
+companyLinkedInURL = "https://www.linkedin.com/company/software-house-norbix-shn/"
 defaultTheme = "dark" # or "light" or "auto"
 ShowHomeInNavbar = true
 
@@ -50,7 +52,7 @@ lang = "en"
 # Homepage copy; markup lives in layouts/index.html.
 [params.homepage]
 name = "Norbert Jakubczak"
-role = "Software Engineer · Technology Partner"
+role = "Founder & Software Engineer"
 headline = "Think **independently.** Build **deliberately.**"
 description = "Engineering notes on software systems, architecture, and the decisions behind them."
 avatar = "images/my_avatar-transparent.png"

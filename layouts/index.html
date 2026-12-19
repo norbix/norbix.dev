@@ -2,7 +2,7 @@
 {{ $home := site.Params.homepage }}
 <section class="home-hero" aria-labelledby="hero-headline">
   <img class="home-avatar" src="{{ $home.avatar | relURL }}" alt="{{ $home.avatarAlt }}" width="120" height="120">
-  <p class="home-name">{{ $home.name }}</p>
+  <p class="home-name"><a href="{{ site.Params.personalLinkedInURL }}" target="_blank" rel="noopener noreferrer" aria-label="{{ $home.name }} on LinkedIn (opens in a new tab)">{{ $home.name }}&nbsp;<span aria-hidden="true">{{ partial "svg.html" (dict "name" "linkedin") }}</span></a></p>
   <p class="home-role">{{ $home.role }}</p>
   <h1 id="hero-headline">{{ $home.headline | markdownify }}</h1>
   <p class="home-description">{{ $home.description }}</p>

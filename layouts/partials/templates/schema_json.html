@@ -8,10 +8,11 @@
   "description": {{ site.Params.description | plainify | truncate 180 | safeHTML }},
   "thumbnailUrl": {{ site.Params.assets.favicon | default "favicon.ico" | absURL }},
   "sameAs": [
+    {{ site.Params.companyLinkedInURL }}
     {{- if site.Params.schema.sameAs }}
-      {{ range $i, $e := site.Params.schema.sameAs }}{{ if $i }}, {{ end }}{{ trim $e " " }}{{ end }}
+      {{ range $i, $e := site.Params.schema.sameAs }}, {{ trim $e " " }}{{ end }}
     {{- else}}
-      {{ range $i, $e := site.Params.SocialIcons }}{{ if $i }}, {{ end }}{{ trim $e.url " " | safeURL }}{{ end }}
+      {{ range $i, $e := site.Params.SocialIcons }}, {{ trim $e.url " " | safeURL }}{{ end }}
     {{- end}}
   ]
 }
@@ -95,12 +96,14 @@
   {{- if $i }}, {{end -}}
   {
     "@type": "Person",
+    {{ if in (slice site.Params.author site.Params.homepage.name) $v }}"sameAs": [{{ site.Params.personalLinkedInURL }}],{{ end }}
     "name": {{ $v }}
   }
   {{- end }}],
     {{- else -}}
   {
     "@type": "Person",
+    {{ if in (slice site.Params.author site.Params.homepage.name) . }}"sameAs": [{{ site.Params.personalLinkedInURL }}],{{ end }}
     "name": {{ . }}
   },
     {{- end -}}
@@ -112,6 +115,7 @@
   "publisher": {
     "@type": "{{- ( site.Params.schema.publisherType | default "Organization") | title -}}",
     "name": {{ site.Title }},
+    "sameAs": [{{ site.Params.companyLinkedInURL }}],
     "logo": {
       "@type": "ImageObject",
       "url": {{ site.Params.assets.favicon | default "favicon.ico" | absURL }}
