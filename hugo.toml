@@ -51,6 +51,8 @@ lang = "en"
 
 # Homepage copy; markup lives in layouts/index.html.
 [params.homepage]
+seoTitle = "Norbix – Norbert Jakubczak | Software Engineering Blog"
+seoDescription = "Engineering notes by Norbert Jakubczak (Norbix) on distributed systems, software architecture, Go, Python, TypeScript, AWS and Kubernetes."
 name = "Norbert Jakubczak"
 role = "Founder & Software Engineer"
 headline = "Think **independently.** Build **deliberately.**"

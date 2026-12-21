@@ -1,20 +1,36 @@
+{{- $personID := printf "%s#person" site.Home.Permalink -}}
 {{ if .IsHome }}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "{{- ( site.Params.schema.publisherType | default "Organization") | title -}}",
-  "name": {{ site.Title }},
+  "@type": "WebSite",
+  "@id": {{ printf "%s#website" site.Home.Permalink }},
   "url": {{ site.Home.Permalink }},
-  "description": {{ site.Params.description | plainify | truncate 180 | safeHTML }},
-  "thumbnailUrl": {{ site.Params.assets.favicon | default "favicon.ico" | absURL }},
+  "name": {{ site.Title }},
+  "alternateName": {{ site.Params.author }},
+  "publisher": {"@id": {{ $personID }}}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": {{ $personID }},
+  "name": {{ site.Params.homepage.name }},
+  "alternateName": {{ site.Params.author }},
+  "url": {{ site.Home.Permalink }},
+  "jobTitle": {{ site.Params.homepage.role }},
   "sameAs": [
-    {{ site.Params.companyLinkedInURL }}
-    {{- if site.Params.schema.sameAs }}
-      {{ range $i, $e := site.Params.schema.sameAs }}, {{ trim $e " " }}{{ end }}
-    {{- else}}
-      {{ range $i, $e := site.Params.SocialIcons }}, {{ trim $e.url " " | safeURL }}{{ end }}
-    {{- end}}
-  ]
+    {{ site.Params.personalLinkedInURL }}
+    {{- range where site.Params.social "name" "in" (slice "github" "twitter") }}, {{ .url }}{{ end }}
+  ],
+  "worksFor": {
+    "@type": "Organization",
+    "@id": "https://shn.norbix.dev/#organization",
+    "name": "Software House NORBIX",
+    "alternateName": "SHN",
+    "url": "https://shn.norbix.dev/"
+  }
 }
 </script>
 {{- else if (or .IsPage .IsSection) }}
@@ -96,14 +112,14 @@
   {{- if $i }}, {{end -}}
   {
     "@type": "Person",
-    {{ if in (slice site.Params.author site.Params.homepage.name) $v }}"sameAs": [{{ site.Params.personalLinkedInURL }}],{{ end }}
+    {{ if in (slice site.Params.author site.Params.homepage.name) $v }}"@id": {{ $personID }}, "sameAs": [{{ site.Params.personalLinkedInURL }}],{{ end }}
     "name": {{ $v }}
   }
   {{- end }}],
     {{- else -}}
   {
     "@type": "Person",
-    {{ if in (slice site.Params.author site.Params.homepage.name) . }}"sameAs": [{{ site.Params.personalLinkedInURL }}],{{ end }}
+    {{ if in (slice site.Params.author site.Params.homepage.name) . }}"@id": {{ $personID }}, "sameAs": [{{ site.Params.personalLinkedInURL }}],{{ end }}
     "name": {{ . }}
   },
     {{- end -}}
@@ -112,15 +128,7 @@
     "@type": "WebPage",
     "@id": {{ .Permalink | safeHTML }}
   },
-  "publisher": {
-    "@type": "{{- ( site.Params.schema.publisherType | default "Organization") | title -}}",
-    "name": {{ site.Title }},
-    "sameAs": [{{ site.Params.companyLinkedInURL }}],
-    "logo": {
-      "@type": "ImageObject",
-      "url": {{ site.Params.assets.favicon | default "favicon.ico" | absURL }}
-    }
-  }
+  "publisher": {"@id": {{ $personID }}}
 }
 </script>
 {{- end }}{{/* .IsPage end */}}
