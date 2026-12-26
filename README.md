@@ -1,4 +1,6 @@
-# SDLC Playbook
+# norbix.dev
+
+See the [technical SEO report, production validation commands and Search Console checklist](docs/seo.md). Run `python3 scripts/check_seo.py` after a clean minified production build.
 
 This repository contains the source code and content behind [https://norbix.dev](https://norbix.dev) — a personal knowledge base and technical playbook by Norbert Jakubczak (Mr. Norbix), focused on Software Development Lifecycle (SDLC), DevOps, and engineering practices. Built with [Hugo](https://gohugo.io/) and deployed via GitHub Pages.
 

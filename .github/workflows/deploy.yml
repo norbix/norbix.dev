@@ -39,6 +39,9 @@ jobs:
           hugo version
           hugo --minify
 
+      - name: Validate production SEO
+        run: python3 scripts/check_seo.py
+
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4
         with:

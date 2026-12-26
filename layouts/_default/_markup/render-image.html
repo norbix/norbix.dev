@@ -1,0 +1,11 @@
+{{- $image := .Page.Resources.GetMatch .Destination -}}
+{{- $alt := .PlainText -}}
+{{- if eq (lower $alt) "banner" }}{{ $alt = .Page.Title }}{{ end -}}
+{{- if and $image (in (slice "jpeg" "png" "webp" "gif") $image.MediaType.SubType) -}}
+  {{- if and (ne $image.MediaType.SubType "gif") (gt $image.Width 1200) -}}
+    {{- $image = $image.Process "resize 1200x" -}}
+  {{- end -}}
+  <img loading="lazy" decoding="async" src="{{ $image.RelPermalink }}" width="{{ $image.Width }}" height="{{ $image.Height }}" alt="{{ $alt }}"{{ with .Title }} title="{{ . }}"{{ end }}>
+{{- else -}}
+  <img loading="lazy" src="{{ .Destination | safeURL }}" alt="{{ $alt }}"{{ with .Title }} title="{{ . }}"{{ end }}>
+{{- end -}}

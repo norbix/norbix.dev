@@ -17,7 +17,7 @@ Integration patterns provide reusable solutions for connecting distributed syste
 Whether you’re building microservices, SaaS platforms, or cloud-native applications, you’ll often face challenges around **data exchange, reliability, and scalability**. Enterprise Integration Patterns (EIP) give you a toolkit to design robust communication between components.
 
 <div style="display: flex; justify-content: center;">
-  <img src="banner.png" alt="Integration Patterns in Go" style="max-width: 100%; height: auto;" />
+  <img src="banner.png" width="726" height="703" alt="Integration Patterns in Go" style="max-width: 100%; height: auto;" />
 </div>
 
 ---
@@ -211,7 +211,7 @@ Go’s net/http or grpc are common implementations.
 
     - Synchronous, one-to-one.
 
-    - Example: GET /users/42 → {"id":42,"name":"Norbert"}.
+    - Example: `GET /users/42` → {"id":42,"name":"Norbert"}.
 
 ```mermaid
 sequenceDiagram
@@ -403,7 +403,7 @@ func (s *Server) StreamUserEvents(ws *websocket.Conn) {
 
 Imagine a User Service with CQRS:
 
-- Writes (`REST`): POST /users creates a user and emits UserCreated.
+- Writes (`REST`): `POST /users` creates a user and emits UserCreated.
 
 - Other `microservices` (Billing, Notifications) consume that event asynchronously and update their state.
 

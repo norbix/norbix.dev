@@ -19,7 +19,7 @@ They provide a shared language for developers and encourage best practices in sy
 In this article, we'll explore some of the most widely used design patterns in Go, grouped into three categories: creational, structural, and behavioral.
 
 <div style="display: flex; justify-content: center;">
-  <img src="banner.jpg" alt="Design Patterns in Go" style="max-width: 100%; height: auto;" />
+  <img src="banner.jpg" width="480" height="320" alt="Design Patterns in Go" style="max-width: 100%; height: auto;" />
 </div>
 
 ---

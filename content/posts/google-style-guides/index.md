@@ -183,12 +183,12 @@ At the time of writing, the collection includes guides for technologies such as:
 | Language / Technology | Style Guide                                                                            |
 | --------------------- | -------------------------------------------------------------------------------------- |
 | C++                   | [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html)            |
-| C#                    | [Google C# Style Guide](https://google.github.io/styleguide/csharp-style.html)         |
+| C#                    | [Google C# Style Guide](https://github.com/google/styleguide/blob/355ad72e6b01efe6a29481c627068a381dc0af4b/csharp-style.md)         |
 | Go                    | [Google Go Style Guide](https://google.github.io/styleguide/go/)                       |
 | HTML/CSS              | [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html)   |
 | Java                  | [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html)          |
 | JavaScript            | [Google JavaScript Style Guide](https://google.github.io/styleguide/jsguide.html)      |
-| JSON                  | [Google JSON Style Guide](https://google.github.io/styleguide/jsoncstyleguide.xml)     |
+| JSON                  | [Google JSON Style Guide](https://github.com/google/styleguide/blob/1d18594f01803e05b6488509831b08d6dfe14109/jsoncstyleguide.xml)     |
 | Markdown              | [Google Markdown Style Guide](https://google.github.io/styleguide/docguide/style.html) |
 | Python                | [Google Python Style Guide](https://google.github.io/styleguide/pyguide.html)          |
 | Shell                 | [Google Shell Style Guide](https://google.github.io/styleguide/shellguide.html)        |

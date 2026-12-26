@@ -7,6 +7,14 @@ buildDrafts = false
 buildFuture = true
 buildExpired = false
 
+# Let Hugo resize the existing static avatar without changing its public URL.
+[[module.mounts]]
+source = "assets"
+target = "assets"
+[[module.mounts]]
+source = "static/images"
+target = "assets/profile"
+
 [pagination]
 pagerSize = 10
 
@@ -74,7 +82,7 @@ url = "/about/"
 
 [[params.homepage.links]]
 name = "Work with me"
-url = "/about/#-work-with-me"
+url = "/about/#work-with-me"
 
 # Menus (top nav)
 [[menu.main]]

@@ -8,16 +8,15 @@ summary = 'Learn how to implement a flexible and extensible protocol pattern in 
 comments = true
 ShowToc = true
 TocOpen = true
-image = 'generic-protocol.jpg'
+images = ['banner.jpg']
 weight = 19
 +++
 
-![banner](banner.jpg)
+![Generic Protocol Pattern in Go](banner.jpg)
 
 In systems programming and CLI tool design, a consistent and extensible protocol can make or break maintainability. Whether you're building a REPL, a network service, or an internal CLI for scripting, the Generic Protocol Pattern helps you separate commands, parsers, and handlers.
 
 This post introduces the pattern and demonstrates how to build a robust protocol interpreter in Go — one line at a time.
-<div style="display: flex; justify-content: center;"> <img src="generic-protocol.jpg" alt="Generic Protocol Pattern in Go" style="max-width: 100%; height: auto;" /> </div>
 
 ---
 

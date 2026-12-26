@@ -10,7 +10,7 @@ description: "Norbert Jakubczak — Norbix. Software Engineer and Technology Par
 Hi, I'm **Norbert Jakubczak** — aka **Norbix** 👋
 
 <figure style="max-width: 500px; margin: 1rem 0;">
-  <img src="/images/my_photo.jpg" alt="Norbert Jakubczak — Norbix" style="width: 100%; border-radius: 10px;" />
+  <img src="/images/my_photo.jpg" width="1920" height="1080" alt="Norbert Jakubczak — Norbix" style="width: 100%; border-radius: 10px;" />
   <figcaption style="text-align: center; font-style: italic; color: var(--secondary);">
     Building software. Chasing horizons.
   </figcaption>
@@ -102,7 +102,7 @@ You can read feedback about working with me on Google:
 ## How This Blog Is Built
 
 <figure style="max-width: 500px; margin: 1rem 0;">
-  <img src="/images/physical_dev_env_setup.jpg" alt="The workspace behind norbix.dev" loading="lazy" style="width: 100%; border-radius: 10px;" />
+  <img src="/images/physical_dev_env_setup.jpg" width="2016" height="1512" alt="The workspace behind norbix.dev" loading="lazy" style="width: 100%; border-radius: 10px;" />
   <figcaption style="text-align: center; font-style: italic; color: var(--secondary);">
     Engineering norbix.dev — behind the scenes.
   </figcaption>

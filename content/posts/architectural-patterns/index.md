@@ -19,7 +19,7 @@ weight = 21
 In this article, we’ll explore four influential architectural patterns — **MVC**, **Hexagonal**, **CQRS**, and **Microservices** — and see how they apply to Go development.
 
 <div style="display: flex; justify-content: center;">
-  <img src="banner.jpg" alt="Architectural Patterns in Go" style="max-width: 100%; height: auto;" />
+  <img src="banner.jpg" width="1024" height="575" alt="Architectural Patterns in Go" style="max-width: 100%; height: auto;" />
 </div>
 
 ---
@@ -433,7 +433,7 @@ func main() {
 
 - Controller: tiny; only HTTP + mapping + error codes.
 
-- DTO: versioned (e.g., /v1), validated, stable to external changes.
+- DTO: versioned (e.g., `/v1`), validated, stable to external changes.
 
 - Service: business orchestration; no HTTP/SQL.
 

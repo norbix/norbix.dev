@@ -9,6 +9,8 @@ body.dark {
   --brand-line: #344776;
 }
 
+.post-content img[width][height] { height: auto; }
+
 .header { border-bottom: 1px solid var(--brand-line); }
 .header .nav { max-width: 1380px; }
 .header .logo a {

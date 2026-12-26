@@ -33,6 +33,18 @@
   }
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  "@id": {{ printf "%s#blog" site.Home.Permalink }},
+  "url": {{ "posts/" | absURL }},
+  "name": {{ site.Title }},
+  "isPartOf": {"@id": {{ printf "%s#website" site.Home.Permalink }}},
+  "author": {"@id": {{ $personID }}},
+  "publisher": {"@id": {{ $personID }}}
+}
+</script>
 {{- else if (or .IsPage .IsSection) }}
 {{/* BreadcrumbList */}}
 {{- $url := replace .Parent.Permalink ( printf "%s" site.Home.Permalink) "" }}
@@ -72,13 +84,18 @@
   ]
 }
 </script>
-{{- if .IsPage }}
+{{- if eq .RelPermalink "/about/" }}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AboutPage","url":{{ .Permalink }},"about":{"@id":{{ $personID }}}}
+</script>
+{{- else if and .IsPage (eq .Section "posts") }}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
+  "isPartOf": {"@id": {{ printf "%s#blog" site.Home.Permalink }}},
   "headline": {{ .Title | plainify}},
-  "name": "{{ .Title | plainify }}",
+  "name": {{ .Title | plainify }},
   "description": {{ with .Description | plainify }}{{ . }}{{ else }}{{ .Summary | plainify  }}{{ end -}},
   "keywords": [
     {{- if .Params.keywords }}
@@ -88,7 +105,7 @@
     {{- end }}
   ],
   "articleBody": {{ .Content | safeJS | htmlUnescape | plainify }},
-  "wordCount" : "{{ .WordCount }}",
+  "wordCount": {{ .WordCount }},
   "inLanguage": {{ .Language.Lang | default "en-us" }},
   {{ if .Params.cover.image -}}
   "image":
@@ -101,6 +118,8 @@
     {{- $images := partial "partials/templates/_funcs/get-page-images" . -}}
     {{- with index $images 0 -}}
   "image": {{ .Permalink }},
+    {{- else }}
+  "image": {{ site.Params.homepage.avatar | absURL }},
     {{- end }}
   {{- end -}}
   "datePublished": {{ .PublishDate }},
@@ -120,7 +139,7 @@
   {
     "@type": "Person",
     {{ if in (slice site.Params.author site.Params.homepage.name) . }}"@id": {{ $personID }}, "sameAs": [{{ site.Params.personalLinkedInURL }}],{{ end }}
-    "name": {{ . }}
+    "name": {{ cond (eq . site.Params.author) site.Params.homepage.name . }}
   },
     {{- end -}}
   {{- end }}

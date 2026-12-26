@@ -18,12 +18,10 @@
 {{- end -}}
 {{ if .IsHome }} home{{ end }}" id="top">
     {{- partialCached "header.html" . .Page -}}
-    <main class="main">
+    <main class="main" id="main">
         {{- block "main" . }}{{ end }}
     </main>
     {{ partialCached "footer.html" . .Layout .Kind (.Param "hideFooter") (.Param "ShowCodeCopyButtons") -}}
-<!-- Existing LinkedIn profile badge integration -->
-<script src="https://platform.linkedin.com/badges/js/profile.js" async defer></script>
 </body>
 
 </html>

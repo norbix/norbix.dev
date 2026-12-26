@@ -13,7 +13,7 @@ weight = 22
 +++
 
 <div style="display: flex; justify-content: center;">
-  <img src="banner.jpg" alt="REST vs GraphQL vs WebSocket vs gRPC" style="max-width: 100%; height: auto;" />
+  <img src="banner.jpg" width="612" height="612" alt="REST vs GraphQL vs WebSocket vs gRPC" style="max-width: 100%; height: auto;" />
 </div>
 
 ---
@@ -170,7 +170,7 @@ GraphQL is a query language and runtime for APIs, designed to give clients exact
 
 - Client-driven queries → consumers choose the fields they want, reducing over-fetching and under-fetching.
    
-- Single endpoint → no need for multiple REST endpoints; everything is served through one /graphql endpoint.
+- Single endpoint → no need for multiple REST endpoints; everything is served through one `/graphql` endpoint.
    
 - Strong typing → schema defines all available queries, mutations, and types, which improves tooling and auto-documentation.
    
@@ -198,7 +198,7 @@ query {
 }
 ```
 
-➡️ The above query retrieves a user with their id, name, and the title + creation date of their posts — all in a single round trip. In REST, this might require multiple endpoints (/users/123, /users/123/posts).
+➡️ The above query retrieves a user with their id, name, and the title + creation date of their posts — all in a single round trip. In REST, this might require multiple endpoints (`/users/123`, `/users/123/posts`).
 
 ---
 

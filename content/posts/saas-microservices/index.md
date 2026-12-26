@@ -314,11 +314,11 @@ Transformations – rewrites headers, payloads, or even protocols.
 
 1. Kong routes the request
 
-    - /docs/* → goes to Docs Service
+    - `/docs/*` → goes to Docs Service
     
-    - /billing/* → goes to Billing Service
+    - `/billing/*` → goes to Billing Service
     
-    - /auth/* → goes to Auth Service
+    - `/auth/*` → goes to Auth Service
     
     - Kong uses an internal service registry (DB or declarative YAML).
 

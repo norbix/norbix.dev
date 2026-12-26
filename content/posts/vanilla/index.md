@@ -154,7 +154,7 @@ Frameworks provide:
 
 Let’s say you’re building a job processing API:
 
-- POST /jobs → returns 202
+- `POST /jobs` → returns 202
 - DynamoDB stores state
 - S3 stores results
 - Workers process async tasks

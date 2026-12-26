@@ -1,5 +1,5 @@
 {{ define "main" }}
-<main id="main">
+
     {{ partial "breadcrumbs.html" . }}
     <header class="page-header">
         <h1>{{ .Title }}</h1>
@@ -10,5 +10,5 @@
         <li><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }} ({{ .Count }})</a></li>
         {{ end }}
     </ul>
-</main>
+
 {{ end }}

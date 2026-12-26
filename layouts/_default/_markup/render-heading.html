@@ -1,0 +1,3 @@
+{{- /* The single page template already supplies the article H1. */ -}}
+{{- $level := math.Max 2 .Level | int -}}
+<h{{ $level }} id="{{ .Anchor | safeURL }}">{{ .Text | safeHTML }}</h{{ $level }}>
