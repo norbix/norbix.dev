@@ -117,6 +117,18 @@ The blog follows the same principles I value in software projects: version contr
 
 ---
 
+## Beyond Engineering
+
+### Business Mobility
+
+<figure style="max-width: 500px; margin: 1rem 0;">
+  <img src="/images/business-mobility.png" width="1086" height="1448" alt="Norbert Jakubczak on a Honda Forza 750 outside the NORBIX office" loading="lazy" style="width: 100%; border-radius: 10px;" />
+</figure>
+
+Professionalism, independence and efficient urban mobility. Combining business engagements with the practicality and elegance of the Honda Forza 750.
+
+---
+
 ## Connect With Me
 
 - **GitHub:** [@norbix](https://github.com/norbix)
