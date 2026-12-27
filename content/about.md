@@ -10,7 +10,7 @@ description: "Norbert Jakubczak — Norbix. Software Engineer and Technology Par
 Hi, I'm **Norbert Jakubczak** — aka **Norbix** 👋
 
 <figure style="max-width: 500px; margin: 1rem 0;">
-  <img src="/images/my_photo.jpg" width="1920" height="1080" alt="Norbert Jakubczak — Norbix" style="width: 100%; border-radius: 10px;" />
+  <img src="/images/business-mobility.png" width="1086" height="1448" alt="Norbert Jakubczak on a Honda Forza 750 outside the NORBIX office" style="width: 100%; height: auto; border-radius: 10px;" />
   <figcaption style="text-align: center; font-style: italic; color: var(--secondary);">
     Building software. Chasing horizons.
   </figcaption>
@@ -114,18 +114,6 @@ The blog follows the same principles I value in software projects: version contr
 - **Build and deployment:** GitHub Actions.
 - **Hosting:** GitHub Pages.
 - **Workflow:** articles and site changes are versioned alongside the source.
-
----
-
-## Beyond Engineering
-
-### Business Mobility
-
-<figure style="max-width: 500px; margin: 1rem 0;">
-  <img src="/images/business-mobility.png" width="1086" height="1448" alt="Norbert Jakubczak on a Honda Forza 750 outside the NORBIX office" loading="lazy" style="width: 100%; border-radius: 10px;" />
-</figure>
-
-Professionalism, independence and efficient urban mobility. Combining business engagements with the practicality and elegance of the Honda Forza 750.
 
 ---
 
